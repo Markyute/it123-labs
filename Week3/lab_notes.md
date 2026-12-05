@@ -2,7 +2,7 @@
 
 ## User and Group Management in Ubuntu Server
 
-**Student:** John Mark C. Idanan & Catlyn L. Ruiz
+**Students:** John Mark C. Idanan & Catlyn L. Ruiz
 
 ## Part 2 - User & Group Management in Ubuntu
 
